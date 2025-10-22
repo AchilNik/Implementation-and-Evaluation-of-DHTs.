@@ -1,0 +1,5 @@
+docker system prune -a   #Διαγραφή όλων
+
+docker network create chord_network  # Δημιουργία δικτύου
+
+docker-compose up --build   # Δημιουργία όλων image του Docker
